@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Ignore Jupyter notebooks
+# OR (if you want specific only)
+1.0_RAG*
+2.0_RAG*
+3.0_RAG*
+4.0_RAG*
+
+# ✅ Allow final notebook
+!RAG_Multiple_PDF.ipynb
+
+# 📂 Ignore folders
+DOCS/
+Vector/
+vector_db/
+faiss_index/
